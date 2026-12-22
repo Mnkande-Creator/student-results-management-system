@@ -1,0 +1,36 @@
+
+# Ignore VS Code settings folder
+.vscode/
+
+# Ignore local database configuration
+/config/database.php
+
+# Ignore database backups
+*.sql
+*.sql.gz
+*.sql.zip
+*.bak
+*.dump
+
+# Ignore application backups
+/backup/
+
+# Ignore session files
+*.session
+*.sess
+
+# Ignore environment files
+.env
+.env.*
+!.env.example
+
+# Ignore operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Ignore temporary files and logs
+*.log
+*.tmp
+*.temp
+error_log
